@@ -93,7 +93,7 @@ function PasswordGenetetor() {
         >
           Generate Password
         </button>
-        <h5 className="font-semibold text-lg">{password}</h5>
+        <h5 className="font-bold text-2xl font-bold text-center mb-4 w-auto m-[10px] h-auto bg-green-100 border-1  text-gray-600">{password}</h5>
       </div>
     </div>
   );
